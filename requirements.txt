@@ -4,7 +4,16 @@ streamlit
 # Framework xử lý AI và RAG
 langchain
 langchain-community
-langchain-google-genai
+langchain-text-splitters
+langchain-core
+
+# AI model (Generative)
+langchain-groq
+groq
+
+# Embeding model
+langchain-huggingface
+sentence-transformers
 
 # Xử lý file PDF và văn bản
 pypdf

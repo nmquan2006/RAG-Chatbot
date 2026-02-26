@@ -1,15 +1,12 @@
 import os
 import hashlib
-from dotenv import load_dotenv
-from langchain_google_genai import GoogleGenerativeAIEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
 
-# Load environment variables from .env file
-load_dotenv()
 
 db_path= "vector_db"
-embedding_model = "models/embedding-001"
-EMBEDDING = GoogleGenerativeAIEmbeddings(model=embedding_model)
+embedding_model = "sentence-transformers/all-mpnet-base-v2"
+EMBEDDING = HuggingFaceEmbeddings(model=embedding_model)
 
 def load_vector_database():
     if not os.path.exists(db_path):
