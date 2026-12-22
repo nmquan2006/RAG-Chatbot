@@ -25,3 +25,6 @@ vector_db/*
 # --- OS (File rác của hệ điều hành) ---
 .DS_Store
 Thumbs.db
+
+#Chore
+log.json
